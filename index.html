@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня «Зерно»</title>
+
+    <!-- Шрифты: Playfair Display (заголовки) и Inter (текст) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Стили: сначала reset, потом основной файл -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Секция 1: шапка и навигация -->
+    <header class="header">
+        <div class="container header__inner">
+            <a class="header__logo" href="#hero">
+                <img class="header__logo-img" src="img/logo.svg" alt="Логотип">
+                <span class="header__logo-text">Зерно</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="#about">О нас</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#menu">Меню</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#gallery">Галерея</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#reviews">Отзывы</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секция 2: главный экран -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Кофе, который хочется пить медленно</h1>
+                    <p class="hero__text">Обжариваем зерно каждую неделю и готовим напитки из свежих ингредиентов.</p>
+                    <div class="hero__buttons">
+                        <a class="button" href="#menu">Смотреть меню</a>
+                        <a class="button button--outline" href="#contacts">Как нас найти</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция 3: о нас -->
+        <section class="section about" id="about">
+            <div class="container about__inner">
+                <img class="about__img" src="img/about.jpg" alt="Чашка кофе">
+                <div class="about__content">
+                    <h2 class="about__title">О нашей кофейне</h2>
+                    <p class="about__text">«Зерно» открылась в 2020 году. Мы работаем напрямую с небольшими фермами и сами обжариваем кофе.</p>
+                    <p class="about__text">Уютный зал, дружелюбные бариста и десерты собственного приготовления — приходите на чашку кофе.</p>
+                    <ul class="about__list">
+                        <li class="about__item">
+                            <img class="about__icon" src="img/icon-leaf.svg" alt="">
+                            <p class="about__item-title">Свежее зерно</p>
+                        </li>
+                        <li class="about__item">
+                            <img class="about__icon" src="img/icon-clock.svg" alt="">
+                            <p class="about__item-title">С 8:00 до 22:00</p>
+                        </li>
+                        <li class="about__item">
+                            <img class="about__icon" src="img/icon-heart.svg" alt="">
+                            <p class="about__item-title">Домашняя атмосфера</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция 4: меню -->
+        <section class="section section--dark menu" id="menu">
+            <div class="container">
+                <h2 class="section__title">Популярное меню</h2>
+                <ul class="menu__list">
+                    <li class="menu__card">
+                        <img class="menu__card-img" src="img/menu-1.jpg" alt="Американо">
+                        <div class="menu__card-body">
+                            <h3 class="menu__card-title">Американо</h3>
+                            <p class="menu__card-text">Классический чёрный кофе из эспрессо и горячей воды.</p>
+                            <p class="menu__card-price">150 ₽</p>
+                        </div>
+                    </li>
+                    <li class="menu__card">
+                        <img class="menu__card-img" src="img/menu-2.jpg" alt="Капучино">
+                        <div class="menu__card-body">
+                            <h3 class="menu__card-title">Капучино</h3>
+                            <p class="menu__card-text">Эспрессо с нежной молочной пенкой.</p>
+                            <p class="menu__card-price">200 ₽</p>
+                        </div>
+                    </li>
+                    <li class="menu__card">
+                        <img class="menu__card-img" src="img/menu-3.jpg" alt="Матча-латте">
+                        <div class="menu__card-body">
+                            <h3 class="menu__card-title">Матча-латте</h3>
+                            <p class="menu__card-text">Японский зелёный чай матча с молоком.</p>
+                            <p class="menu__card-price">250 ₽</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Секция 5: галерея -->
+        <section class="section gallery" id="gallery">
+            <div class="container">
+                <h2 class="section__title">Наша галерея</h2>
+                <ul class="gallery__list">
+                    <li class="gallery__item"><img class="gallery__img" src="img/gallery-1.webp" alt="Фото 1"></li>
+                    <li class="gallery__item"><img class="gallery__img" src="img/gallery-2.webp" alt="Фото 2"></li>
+                    <li class="gallery__item"><img class="gallery__img" src="img/gallery-3.webp" alt="Фото 3"></li>
+                    <li class="gallery__item"><img class="gallery__img" src="img/gallery-4.webp" alt="Фото 4"></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Секция 6: отзывы -->
+        <section class="section reviews" id="reviews">
+            <div class="container">
+                <h2 class="section__title">Отзывы гостей</h2>
+                <ul class="reviews__list">
+                    <li class="reviews__item">
+                        <p class="reviews__text">«Лучший капучино в городе! Прихожу сюда каждое утро перед работой.»</p>
+                        <div class="reviews__author">
+                            <img class="reviews__avatar" src="img/avatar-1.jpg" alt="Аватар">
+                            <span class="reviews__name">Алексей</span>
+                        </div>
+                    </li>
+                    <li class="reviews__item">
+                        <p class="reviews__text">«Очень уютно, вкусные десерты и приветливые бариста.»</p>
+                        <div class="reviews__author">
+                            <img class="reviews__avatar" src="img/avatar-2.jpg" alt="Аватар">
+                            <span class="reviews__name">Мария</span>
+                        </div>
+                    </li>
+                    <li class="reviews__item">
+                        <p class="reviews__text">«Купил зерно домой — вкус просто отличный, буду заказывать ещё.»</p>
+                        <div class="reviews__author">
+                            <img class="reviews__avatar" src="img/avatar-3.jpg" alt="Аватар">
+                            <span class="reviews__name">Дмитрий</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Секция 7: контакты -->
+        <section class="section section--dark contacts" id="contacts">
+            <div class="container">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contacts__inner">
+                    <div class="contacts__info">
+                        <p class="contacts__item"><span class="contacts__label">Адрес</span><span class="contacts__value">г. Омск, ул. Ленина, 10</span></p>
+                        <p class="contacts__item"><span class="contacts__label">Телефон</span><a class="contacts__value" href="tel:+73812000000">+7 (3812) 00-00-00</a></p>
+                        <p class="contacts__item"><span class="contacts__label">Время работы</span><span class="contacts__value">Ежедневно с 8:00 до 22:00</span></p>
+                    </div>
+                    <form class="contacts__form" action="#">
+                        <input class="contacts__input" type="text" placeholder="Ваше имя">
+                        <input class="contacts__input" type="email" placeholder="Email">
+                        <textarea class="contacts__input contacts__input--area" placeholder="Сообщение"></textarea>
+                        <button class="button" type="submit">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">© 2026 Кофейня «Зерно». Мартынов В. Е., ПИ-261</p>
+        </div>
+    </footer>
+
+</body>
+</html>
